@@ -7,7 +7,7 @@ Add this hook to your `.pre-commit-config.yaml`:
 ```yaml
 repos:
 - repo: https://github.com/narumiruna/ty-pre-commit
-  rev: v1.1.0
+  rev: v1.2.0
   hooks:
     - id: ty-check
 ```
